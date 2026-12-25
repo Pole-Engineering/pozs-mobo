@@ -2,6 +2,18 @@
 
 All notable changes to POZS MOBO are documented in this file.
 
+## [Unreleased]
+
+### Added
+
+- Exported schematic PDF (`hardware/exports/schematic/pozs_mobo-schematic.pdf`)
+- Prominent **abandoned / unmaintained** notices, including warnings that the design and schematic may contain errors or unclear sections
+
+### Changed
+
+- README and hardware notes now list the schematic PDF as included and the remaining fabrication files as not included
+- Simplified the license section to a short license statement
+
 ## [v0.01.0] — 2026-12-25
 
 Initial public source release of the **v0.01 prototype**.
@@ -17,5 +29,5 @@ Initial public source release of the **v0.01 prototype**.
 ### Not included
 
 - Firmware
-- Schematic PDF, Gerber/drill files, BOM, and pick-and-place files
+- Gerber/drill files, BOM, and pick-and-place files
 - Production validation or regulatory certification
