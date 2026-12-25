@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.swp
+*~
+
+# EasyEDA local backups and temporary files
+*.bak
+*.backup
+*.autosave
+*.tmp
+
+# EasyEDA can create local history/backup folders next to the project
+.history/
+backup/
+backups/
+
+# Logs
+*.log
